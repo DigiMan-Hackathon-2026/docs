@@ -7,11 +7,11 @@ DigiMan Hackathon 2026 クリとも 팀의 기획·회의·조사 문서를 모�
 - 팀 노션: [DigiMan Hackathon](https://app.notion.com/p/digiman-hackerthon-420ac708f27580199ef4f2b8eeb36591)
 - 서비스 소개: [DigiMan-Hackathon-2026 조직 README](https://github.com/DigiMan-Hackathon-2026)
 
-문서는 언어별 폴더로 나눠 두었습니다. 일본어판은 사업기획안, 사용자 조사, 회의록이 있고, 기획안(Doc)은 한국어판만 있습니다.
+문서는 언어별 폴더로 나눠 두었습니다. 한국어판과 일본어판의 내용은 같고, Doc 1.1은 노션 원문만 있습니다.
 
 ```text
 韓国語/   기획안 · 사업기획안 · 인터뷰 · 회의문서
-日本語/   事業企画案 · インタビュー · 議事録
+日本語/   企画案 · 事業企画案 · インタビュー · 議事録
 ```
 
 ## 사업기획안
@@ -22,32 +22,32 @@ DigiMan Hackathon 2026 クリとも 팀의 기획·회의·조사 문서를 모�
 
 ## 기획안 · クリとも
 
-| 번호 | 원본 | 문서 | 내용 |
-|---|---|---|---|
-| 2.1 | [노션](https://app.notion.com/p/424ac708f2758079a84bf049229b5c8c) | [クリとも PRD](韓国語/기획안/Doc2.1_KuriTomo_PRD.pdf) | 서비스 개요와 제품 요구사항 |
-| 2.2 | [노션](https://app.notion.com/p/424ac708f2758082abbde8cf1af06c93) | [クリとも TRD](韓国語/기획안/Doc2.2_KuriTomo_TRD.pdf) | 설계 원칙과 기술 요구사항 |
-| 2.3 | [노션](https://app.notion.com/p/427ac708f275800c97dcf1ddeff4e9af) | [최종 아이디어 도출 과정 및 고안점](韓国語/기획안/Doc2.3_KuriTomo_Idea_Process.pdf) | 주제가 クリとも로 정해지기까지의 과정 |
-| 2.4 | [노션](https://app.notion.com/p/427ac708f27580f98841fe0fd80a9075) | [쿠스리 모듈 기획안](韓国語/기획안/Doc2.4_Kusuri_Module_Plan.pdf) | 의약품 모듈 기획 (최도일) |
-| 2.5 | [노션](https://app.notion.com/p/427ac708f2758047ae36e12aca7921e2) | [매칭 모델 1차 개발안](韓国語/기획안/Doc2.5_Model_Plan.pdf) | 병원·약 매칭 모델 개발 계획 (허민영) |
-| 2.6 | [노션](https://app.notion.com/p/427ac708f27580db870fe0286c10b7ed) | [병원·약 매칭 모델 최종 보고서 v1.2.2](韓国語/기획안/Doc2.6_Model_Final_Report.pdf) | 매칭 모델 성능과 결과 (허민영) |
-| 2.7 | [노션](https://app.notion.com/p/427ac708f27580c68719c7bfab38ff9d) | [UX 기획안](韓国語/기획안/Doc2.7_UX_Plan.pdf) | 사용자 흐름과 UX 기획 (유예은) |
-| 2.8 | [노션](https://app.notion.com/p/427ac708f27580b6bf49fbbf7757de9c) | [약봉투 마스킹(LIFF) 고안점](韓国語/기획안/Doc2.8_LIFF_Masking.pdf) | LIFF 화면에서 약봉투의 개인정보를 가리고 보내는 방식 검토 |
-| 2.9 | [노션](https://app.notion.com/p/427ac708f275802bbbc5d332e1422544) | [매칭 모델 입력 명세 / 피처 설명서](韓国語/기획안/Doc2.9_Model_Input_Spec.pdf) | 사진 → 분류 → 글자 추출 → 매칭 모델로 이어지는 입력 규격 |
+| 번호 | 원본 | 문서 | 日本語 | 내용 |
+|---|---|---|---|---|
+| 2.1 | [노션](https://app.notion.com/p/424ac708f2758079a84bf049229b5c8c) | [クリとも PRD](韓国語/기획안/Doc2.1_KuriTomo_PRD.pdf) | [日本語版](日本語/企画案/Doc2.1_クリとも_PRD.pdf) | 서비스 개요와 제품 요구사항 |
+| 2.2 | [노션](https://app.notion.com/p/424ac708f2758082abbde8cf1af06c93) | [クリとも TRD](韓国語/기획안/Doc2.2_KuriTomo_TRD.pdf) | [日本語版](日本語/企画案/Doc2.2_クリとも_TRD.pdf) | 설계 원칙과 기술 요구사항 |
+| 2.3 | [노션](https://app.notion.com/p/427ac708f275800c97dcf1ddeff4e9af) | [최종 아이디어 도출 과정 및 고안점](韓国語/기획안/Doc2.3_KuriTomo_Idea_Process.pdf) | [日本語版](日本語/企画案/Doc2.3_最終アイデアの導出過程と工夫点.pdf) | 주제가 クリとも로 정해지기까지의 과정 |
+| 2.4 | [노션](https://app.notion.com/p/427ac708f27580f98841fe0fd80a9075) | [쿠스리 모듈 기획안](韓国語/기획안/Doc2.4_Kusuri_Module_Plan.pdf) | [日本語版](日本語/企画案/Doc2.4_クスリ_モジュール企画案（チェ・ドイル）.pdf) | 의약품 모듈 기획 (최도일) |
+| 2.5 | [노션](https://app.notion.com/p/427ac708f2758047ae36e12aca7921e2) | [매칭 모델 1차 개발안](韓国語/기획안/Doc2.5_Model_Plan.pdf) | [日本語版](日本語/企画案/Doc2.5_マッチングモデル_第1次開発案（ホ・ミニョン）.pdf) | 병원·약 매칭 모델 개발 계획 (허민영) |
+| 2.6 | [노션](https://app.notion.com/p/427ac708f27580db870fe0286c10b7ed) | [병원·약 매칭 모델 최종 보고서 v1.2.2](韓国語/기획안/Doc2.6_Model_Final_Report.pdf) | [日本語版](日本語/企画案/Doc2.6_病院・薬マッチングモデル_最終報告書_v1.2.2（ホ・ミニョン）.pdf) | 매칭 모델 성능과 결과 (허민영) |
+| 2.7 | [노션](https://app.notion.com/p/427ac708f27580c68719c7bfab38ff9d) | [UX 기획안](韓国語/기획안/Doc2.7_UX_Plan.pdf) | [日本語版](日本語/企画案/Doc2.7_UX企画案（ユ・イェウン）.pdf) | 사용자 흐름과 UX 기획 (유예은) |
+| 2.8 | [노션](https://app.notion.com/p/427ac708f27580b6bf49fbbf7757de9c) | [약봉투 마스킹(LIFF) 고안점](韓国語/기획안/Doc2.8_LIFF_Masking.pdf) | [日本語版](日本語/企画案/Doc2.8_薬袋マスキング（LIFF）の工夫点.pdf) | LIFF 화면에서 약봉투의 개인정보를 가리고 보내는 방식 검토 |
+| 2.9 | [노션](https://app.notion.com/p/427ac708f275802bbbc5d332e1422544) | [매칭 모델 입력 명세 / 피처 설명서](韓国語/기획안/Doc2.9_Model_Input_Spec.pdf) | [日本語版](日本語/企画案/Doc2.9_マッチングモデル_入力仕様・特徴量説明書.pdf) | 사진 → 분류 → 글자 추출 → 매칭 모델로 이어지는 입력 규격 |
 
 ## 기획안 · 지하철 서비스 (이전 아이디어)
 
 주제를 クリとも로 정하기 전에 검토한 지하철 길안내·스탬프·퀘스트 서비스 문서입니다.
 
-| 번호 | 원본 | 문서 | 내용 |
-|---|---|---|---|
-| 1.1 | [노션](https://app.notion.com/p/421ac708f2758054bdefee78a79288c8) | 서울 지하철 길안내 앱 PRD | 길안내 앱 제품 요구사항 (요약본 PDF 없음, 노션 원문만) |
-| 1.2 | [노션](https://app.notion.com/p/422ac708f275802a9263d5a9ce38f42a) | [서울 지하철 길안내 앱 ERD](韓国語/기획안/Doc1.2_Subway_Guide_ERD.pdf) | 정식 개발용 DB 설계 |
-| 1.3 | [노션](https://app.notion.com/p/422ac708f27580d1bb41e496162aa460) | [지하철 스탬프 기능 PRD](韓国語/기획안/Doc1.3_Stamp_Feature_PRD.pdf) | 역에 도착하면 스탬프를 모으는 기능의 요구사항 |
-| 1.4 | [노션](https://app.notion.com/p/422ac708f27580e2a0e3e301fa38f265) | [지하철 스탬프 기능 ERD](韓国語/기획안/Doc1.4_Stamp_Feature_ERD.pdf) | 여기서울 PostgreSQL 테이블과 관계 |
-| 1.5 | [노션](https://app.notion.com/p/422ac708f27580b2848acbc08edd5c93) | [지하철 스탬프 Seed 데이터](韓国語/기획안/Doc1.5_Subway_Stamp_Seed_Data.pdf) | 서울교통공사 공공데이터로 만든 역 기준 데이터 |
-| 1.6 | [노션](https://app.notion.com/p/422ac708f2758086839dcefbdc96cc1f) | [지하철 스탬프 로깅 모듈](韓国語/기획안/Doc1.6_Subway_Stamp_Logging_Module.pdf) | 구조화 로그, 에러 추적, 헬스 체크 |
-| 1.7 | [노션](https://app.notion.com/p/423ac708f275801d9395e89084079973) | [지하철 서비스·퀘스트 PRD](韓国語/기획안/Doc1.7_Subway_Quest_PRD.pdf) | 서비스·퀘스트 제품 요구사항 |
-| 1.8 | [노션](https://app.notion.com/p/423ac708f27580bba67cdb477f843a8b) | [지하철 서비스·퀘스트 TRD](韓国語/기획안/Doc1.8_Subway_Quest_TRD.pdf) | 서비스·퀘스트 기술 요구사항 |
+| 번호 | 원본 | 문서 | 日本語 | 내용 |
+|---|---|---|---|---|
+| 1.1 | [노션](https://app.notion.com/p/421ac708f2758054bdefee78a79288c8) | 서울 지하철 길안내 앱 PRD | — | 길안내 앱 제품 요구사항 (요약본 PDF 없음, 노션 원문만) |
+| 1.2 | [노션](https://app.notion.com/p/422ac708f275802a9263d5a9ce38f42a) | [서울 지하철 길안내 앱 ERD](韓国語/기획안/Doc1.2_Subway_Guide_ERD.pdf) | [日本語版](日本語/企画案/Doc1.2_ソウル地下鉄道案内アプリ_ERD.pdf) | 정식 개발용 DB 설계 |
+| 1.3 | [노션](https://app.notion.com/p/422ac708f27580d1bb41e496162aa460) | [지하철 스탬프 기능 PRD](韓国語/기획안/Doc1.3_Stamp_Feature_PRD.pdf) | [日本語版](日本語/企画案/Doc1.3_地下鉄スタンプ機能_PRD.pdf) | 역에 도착하면 스탬프를 모으는 기능의 요구사항 |
+| 1.4 | [노션](https://app.notion.com/p/422ac708f27580e2a0e3e301fa38f265) | [지하철 스탬프 기능 ERD](韓国語/기획안/Doc1.4_Stamp_Feature_ERD.pdf) | [日本語版](日本語/企画案/Doc1.4_地下鉄スタンプ機能_ERD.pdf) | 여기서울 PostgreSQL 테이블과 관계 |
+| 1.5 | [노션](https://app.notion.com/p/422ac708f27580b2848acbc08edd5c93) | [지하철 스탬프 Seed 데이터](韓国語/기획안/Doc1.5_Subway_Stamp_Seed_Data.pdf) | [日本語版](日本語/企画案/Doc1.5_地下鉄スタンプ_Seedデータ.pdf) | 서울교통공사 공공데이터로 만든 역 기준 데이터 |
+| 1.6 | [노션](https://app.notion.com/p/422ac708f2758086839dcefbdc96cc1f) | [지하철 스탬프 로깅 모듈](韓国語/기획안/Doc1.6_Subway_Stamp_Logging_Module.pdf) | [日本語版](日本語/企画案/Doc1.6_地下鉄スタンプ_ロギングモジュール.pdf) | 구조화 로그, 에러 추적, 헬스 체크 |
+| 1.7 | [노션](https://app.notion.com/p/423ac708f275801d9395e89084079973) | [지하철 서비스·퀘스트 PRD](韓国語/기획안/Doc1.7_Subway_Quest_PRD.pdf) | [日本語版](日本語/企画案/Doc1.7_地下鉄サービス・クエスト_PRD.pdf) | 서비스·퀘스트 제품 요구사항 |
+| 1.8 | [노션](https://app.notion.com/p/423ac708f27580bba67cdb477f843a8b) | [지하철 서비스·퀘스트 TRD](韓国語/기획안/Doc1.8_Subway_Quest_TRD.pdf) | [日本語版](日本語/企画案/Doc1.8_地下鉄サービス・クエスト_TRD.pdf) | 서비스·퀘스트 기술 요구사항 |
 
 ## 사용자 조사
 
